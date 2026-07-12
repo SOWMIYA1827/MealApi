@@ -1,0 +1,24 @@
+.meal-details {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.meal-img {
+  width: 500px;
+  max-width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.meal-details p {
+  text-align: justify;
+  line-height: 1.8;
+}

@@ -3,7 +3,7 @@ import "./About.css";
 function About() {
   return (
     <div className="about-container">
-      <h1 className="about-title">About MealDB App</h1>
+      <h1 className="about-title">About MealDB</h1>
 
       <p className="about-text">
         This React application uses the MealDB API to display meal
